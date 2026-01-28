@@ -1,0 +1,204 @@
+{
+  "version": "1.0.0",
+  "description": "Curated example prompts for audio-visual AI generation",
+  "categories": {
+    "image": {
+      "product-photography": [
+        {
+          "id": "img-product-minimal",
+          "title": "Minimal Product Shot",
+          "platforms": ["midjourney", "dalle"],
+          "prompt_midjourney": "A sleek wireless earbud case, matte white finish, floating against soft gray gradient background, key light from upper left at 45 degrees creating subtle shadow, commercial product photography, 8k detail, clean minimalist aesthetic --ar 1:1 --v 6 --style raw --s 100",
+          "prompt_dalle": "A professional product photograph of a sleek wireless earbud case with matte white finish. The case floats against a soft gray gradient background. Soft studio lighting from the upper left at 45 degrees creates a subtle shadow beneath. Commercial product photography style with 8K detail and clean minimalist aesthetic. Square composition.",
+          "notes": "Use for e-commerce listings, social media product showcases"
+        },
+        {
+          "id": "img-product-lifestyle",
+          "title": "Lifestyle Product Context",
+          "platforms": ["midjourney", "dalle"],
+          "prompt_midjourney": "A premium leather wallet resting on weathered oak desk, morning sunlight streaming through window creating warm highlights, coffee cup slightly blurred in background, lifestyle product photography, shallow depth of field, cozy masculine aesthetic --ar 4:3 --v 6 --style raw",
+          "prompt_dalle": "A professional lifestyle product photograph of a premium brown leather wallet resting on a weathered oak desk. Morning sunlight streams through a nearby window, creating warm golden highlights on the leather. A coffee cup sits slightly blurred in the background. Shallow depth of field keeps focus on the wallet. Cozy masculine aesthetic with warm color grading. Horizontal composition 4:3.",
+          "notes": "Use for brand storytelling, premium product marketing"
+        }
+      ],
+      "portraits": [
+        {
+          "id": "img-portrait-dramatic",
+          "title": "Dramatic Portrait",
+          "platforms": ["midjourney", "stable-diffusion"],
+          "prompt_midjourney": "Portrait of a weathered fisherman, deep wrinkles telling stories, salt-and-pepper beard, piercing blue eyes catching the light, dramatic Rembrandt lighting with strong shadow on one side, neutral dark background, shot with 85mm lens f/1.8, photorealistic --ar 2:3 --v 6 --style raw --s 200",
+          "prompt_sd": "(portrait of elderly fisherman:1.3), weathered face, (deep wrinkles:1.2), salt and pepper beard, (piercing blue eyes:1.2), (Rembrandt lighting:1.3), dark background, (85mm lens:1.1), (shallow depth of field:1.2), photorealistic, 8k",
+          "negative_sd": "cartoon, anime, illustration, blurry, low quality, watermark, bad anatomy, deformed face, multiple people",
+          "notes": "Use for editorial, character studies, fine art portraits"
+        },
+        {
+          "id": "img-portrait-fashion",
+          "title": "High Fashion Editorial",
+          "platforms": ["midjourney", "dalle"],
+          "prompt_midjourney": "High fashion editorial portrait, model with striking bone structure, avant-garde geometric makeup in metallic gold and black, sleek pulled-back hair, clean white studio background, beauty lighting with soft fill, shot for Vogue magazine, ultra sharp detail --ar 3:4 --v 6 --style raw --s 150",
+          "prompt_dalle": "A high fashion editorial portrait for a luxury magazine. The model has striking bone structure and wears avant-garde geometric makeup in metallic gold and black. Hair is sleek and pulled back tightly. Clean white studio background with professional beauty lighting and soft fill shadows. Ultra sharp detail and clarity. Vertical composition 3:4 aspect ratio.",
+          "notes": "Use for beauty campaigns, editorial spreads"
+        }
+      ],
+      "environments": [
+        {
+          "id": "img-env-cyberpunk",
+          "title": "Cyberpunk Cityscape",
+          "platforms": ["midjourney", "stable-diffusion"],
+          "prompt_midjourney": "Cyberpunk megacity at night, towering holographic advertisements in Japanese and English, rain-slicked streets reflecting neon lights, dense urban layering with sky bridges and flying vehicles, blade runner aesthetic, atmospheric fog, cinematic wide shot --ar 21:9 --v 6 --s 300",
+          "prompt_sd": "(cyberpunk city:1.3), (neon lights:1.2), rain, (holographic advertisements:1.2), night scene, (blade runner:1.1), atmospheric fog, flying vehicles, (cinematic:1.2), detailed, 8k",
+          "negative_sd": "daytime, sunny, cartoon, low quality, blurry, watermark",
+          "notes": "Use for concept art, game environments, sci-fi projects"
+        },
+        {
+          "id": "img-env-cozy-interior",
+          "title": "Cozy Interior",
+          "platforms": ["midjourney", "dalle"],
+          "prompt_midjourney": "Cozy reading nook in a cabin, floor-to-ceiling windows showing snow falling in a pine forest, warm fireplace glow illuminating worn leather armchair, stack of books and steaming mug on side table, hygge aesthetic, golden hour interior lighting, architectural photography --ar 16:9 --v 6 --style raw",
+          "prompt_dalle": "An architectural interior photograph of a cozy reading nook in a mountain cabin. Floor-to-ceiling windows reveal snow falling gently in a pine forest outside. A warm fireplace casts golden glow on a comfortable worn leather armchair. A stack of books and a steaming mug sit on a rustic wooden side table. Hygge aesthetic with warm amber lighting. Horizontal composition 16:9.",
+          "notes": "Use for lifestyle content, interior design, real estate"
+        }
+      ],
+      "concept-art": [
+        {
+          "id": "img-concept-creature",
+          "title": "Fantasy Creature Design",
+          "platforms": ["midjourney", "stable-diffusion"],
+          "prompt_midjourney": "Creature concept art, ancient forest guardian, body made of intertwining roots and moss, glowing amber eyes, bioluminescent markings on bark-like skin, standing in misty ancient grove, character design sheet showing front and side view, fantasy illustration style, detailed rendering --ar 3:2 --v 6 --s 250",
+          "prompt_sd": "(creature design:1.3), forest guardian, (root and moss body:1.2), (glowing amber eyes:1.3), bioluminescent markings, fantasy illustration, (concept art:1.2), mist, ancient forest, detailed, 8k <lora:concept_art:0.7>",
+          "negative_sd": "photo, realistic, blurry, low quality, simple, cartoon",
+          "notes": "Use for game design, fantasy illustration, worldbuilding"
+        }
+      ]
+    },
+    "video": {
+      "product-reveals": [
+        {
+          "id": "vid-product-luxury",
+          "title": "Luxury Product Reveal",
+          "platforms": ["runway", "sora"],
+          "prompt_runway": "Slow dolly in toward a luxury wristwatch resting on black velvet, dramatic sidelight gradually intensifies revealing polished metal edges, camera orbits 20 degrees as light catches the crystal face creating sharp specular highlights, dust particles drift through the focused light beam, shallow depth of field maintains watch sharp against deep black, cinematic color grading with rich blacks and warm gold accents. Duration: 6 seconds",
+          "prompt_sora": "A spotlight gradually illuminates a luxury wristwatch lying on black velvet. As the light grows stronger, it reveals the intricate details of the polished metal case. The camera slowly pushes in while rotating slightly, causing different facets of the watch to catch the light and gleam. Dust particles become visible floating in the light beam. The watch face reflects a soft glow. 6 seconds.",
+          "notes": "Use for luxury product launches, e-commerce video"
+        },
+        {
+          "id": "vid-product-tech",
+          "title": "Tech Product Unboxing Feel",
+          "platforms": ["runway", "kling"],
+          "prompt_runway": "Top-down shot of hands lifting a smartphone from minimal white packaging, device rises into frame catching studio light, fingers rotate phone revealing thin profile and camera array, reflection shows clean workspace environment, smooth deliberate movements, Apple-style product video aesthetic, 4K. Duration: 5 seconds",
+          "prompt_kling": "0-1s: Top-down view of white box, hands enter frame from bottom\n1-3s: Lid lifts revealing smartphone, hands gently extract device\n3-4s: Phone rotates 90 degrees showing thin side profile\n4-5s: Final pose showing screen face, subtle gleam on glass\nSmooth transitions, studio lighting, minimal white aesthetic",
+          "notes": "Use for product launches, unboxing content"
+        }
+      ],
+      "cinematic-scenes": [
+        {
+          "id": "vid-scene-nature",
+          "title": "Epic Nature Scene",
+          "platforms": ["runway", "sora"],
+          "prompt_runway": "Crane shot rising over misty mountain ridge at dawn, camera clears the treeline revealing vast valley below with river winding through, golden sunlight breaks through clouds casting god rays across the landscape, birds scatter from nearby pines as camera passes, parallax effect emphasizes depth and scale, National Geographic documentary cinematography. Duration: 8 seconds",
+          "prompt_sora": "The camera rises slowly above a misty mountain ridge at dawn. As it clears the pine treeline, a vast valley reveals itself below, with a silver river winding through it. Golden sunlight breaks through the clouds, casting dramatic rays across the landscape. Birds take flight from nearby trees, startled by some unseen presence. The sense of scale is immense. 8 seconds.",
+          "notes": "Use for documentaries, travel content, b-roll"
+        },
+        {
+          "id": "vid-scene-urban",
+          "title": "Urban Night Scene",
+          "platforms": ["runway", "kling"],
+          "prompt_runway": "Tracking shot following a lone figure walking through rain-slicked Tokyo alley at night, neon signs reflect in puddles creating abstract color patterns, camera at hip height matching walking pace, shallow focus keeps figure sharp against bokeh city lights, steam rises from street vents, blade runner meets lost in translation atmosphere. Duration: 6 seconds",
+          "prompt_kling": "0-2s: Establish neon-lit Tokyo alley, rain falling, figure enters from left\n2-4s: Camera tracks alongside figure, matching walking pace\n4-6s: Wide reflection in puddle showing neon and figure, rain ripples\nNight, heavy atmosphere, cinematic color grading",
+          "notes": "Use for music videos, narrative shorts, mood pieces"
+        }
+      ],
+      "motion-graphics": [
+        {
+          "id": "vid-motion-logo",
+          "title": "Logo Animation Stinger",
+          "platforms": ["runway", "nanobanana"],
+          "prompt_runway": "Abstract particles coalesce from the edges of frame toward center, swirling in a vortex pattern, particles compress and flash revealing a clean logo mark, subtle shockwave ripples outward, particles settle into stillness, modern tech startup aesthetic, clean white background, smooth 60fps motion. Duration: 3 seconds",
+          "notes": "Use for video intros, brand content"
+        }
+      ]
+    },
+    "audio": {
+      "music-intro": [
+        {
+          "id": "aud-intro-podcast",
+          "title": "Podcast Intro Theme",
+          "platforms": ["suno", "udio"],
+          "prompt_suno": "Genre: Electronic / Future bass, 120 BPM, F minor\nMood: Energetic, modern, professional\n\n[Intro] [driving, synth-forward, building]\n[0-4s] Punchy kick with sidechained synth pad\n[4-10s] Arpeggiator enters, layered with pluck synth, drums build\n[10-14s] Full drop with crisp hi-hats, sub bass, and melodic hook\n[14-15s] Impact hit with reverb tail for transition\n\n[Instrumental only]\n\nStyle tags: electronic, future bass, podcast, intro, logo, energetic, modern, clean production",
+          "notes": "Use for podcast openings, YouTube intros"
+        },
+        {
+          "id": "aud-intro-cinematic",
+          "title": "Cinematic Brand Intro",
+          "platforms": ["suno", "udio"],
+          "prompt_suno": "Genre: Orchestral / Epic trailer, 90 BPM, D minor\nMood: Dramatic, inspiring, powerful\n\n[Intro] [building tension, strings swell]\n[0-4s] Low strings drone, timpani roll builds\n[4-8s] Brass enters with heroic motif, drums join\n[8-12s] Full orchestra climax with choir\n[12-15s] Final resolving chord with cymbal swell\n\n[Instrumental only]\n[Cinematic, trailer, epic]\n\nStyle tags: orchestral, epic, cinematic, trailer, dramatic, powerful, heroic",
+          "notes": "Use for brand videos, product launches, presentations"
+        }
+      ],
+      "full-songs": [
+        {
+          "id": "aud-song-indie",
+          "title": "Indie Pop Song",
+          "platforms": ["suno", "udio"],
+          "prompt_suno": "Genre: Indie pop, 118 BPM, G major\nMood: Nostalgic, hopeful, warm summer feeling\n\n[Intro] [8 bars, acoustic guitar arpeggio, soft drums fade in]\n\n[Verse 1] [intimate, sparse instrumentation]\nWalking down these familiar streets\nMemories living beneath my feet\nEvery corner holds a story\nOf days gone by in all their glory\n\n[Pre-Chorus] [building, add bass]\nAnd I know that time moves on\n\n[Chorus] [full band, uplifting, layered harmonies]\nWe were golden in the summer light\nLaughing until the stars came out at night\nThose days are gone but not forgotten\nWe were golden\n\n[Verse 2] [slight variation, add subtle synth pad]\nPhotographs in faded frames\nReminder of our younger days\n\n[Chorus] [bigger, add vocal ad-libs]\n\n[Bridge] [stripped back, just vocal and acoustic guitar]\nMaybe someday we'll find our way back home\n\n[Chorus] [final, triumphant, extended]\n\n[Outro] [fade out on acoustic guitar arpeggio]\n\nStyle tags: indie pop, nostalgic, summer, acoustic, warm, hopeful, sing-along",
+          "notes": "Full song structure for commercial or personal use"
+        },
+        {
+          "id": "aud-song-lofi",
+          "title": "Lo-Fi Study Beat",
+          "platforms": ["suno", "udio"],
+          "prompt_suno": "Genre: Lo-fi hip hop, 85 BPM, C major\nMood: Relaxed, focused, cozy late night studying\n\n[Intro] [vinyl crackle, soft piano chord]\n\n[Loop A] [main groove]\nDusty boom-bap drums with swing\nMellow Rhodes piano chords\nSubtle vinyl crackle throughout\nWarm sub bass\n\n[Loop B] [variation]\nAdd jazzy saxophone sample, slightly buried in mix\nPiano melody becomes more prominent\n\n[Loop A] [return to main]\n\n[Outro] [fade with vinyl noise]\n\n[Instrumental only]\n[No drops, consistent groove]\n\nStyle tags: lofi, chill, study, beats, jazz, relaxing, cozy, ambient",
+          "notes": "Use for study/work playlists, background content"
+        }
+      ],
+      "sound-effects": [
+        {
+          "id": "aud-sfx-ui",
+          "title": "UI Notification Sound",
+          "platforms": ["audiogen", "custom"],
+          "description": "Primary: Bright crystalline chime, two ascending notes (major third interval)\nTexture: Subtle shimmer reverb tail, 0.5 second decay\nCharacter: Clean, modern, non-intrusive\nDuration: 0.8 seconds total\nFrequency range: Mid-high (1-4kHz fundamental)",
+          "notes": "Use for app notifications, success confirmations"
+        },
+        {
+          "id": "aud-sfx-ambient",
+          "title": "Coffee Shop Ambience",
+          "platforms": ["audiogen", "custom"],
+          "description": "Layer 1 (Primary): Indistinct background conversation, multiple voices at low volume\nLayer 2 (Texture): Occasional coffee machine sounds, cups clinking\nLayer 3 (Environment): HVAC hum, door opening occasionally with street sounds\nLayer 4 (Foreground): Nearby typing on laptop, page turning\nSpatial: Medium-sized room, moderate reverb\nLoop: Seamless 60 seconds",
+          "notes": "Use for focus music, ASMR, video backgrounds"
+        }
+      ]
+    },
+    "voice": {
+      "narration": [
+        {
+          "id": "voice-narration-doc",
+          "title": "Documentary Narration",
+          "platforms": ["elevenlabs", "azure"],
+          "voice_profile": "Male, 40s-50s, American neutral accent, deep warm timbre, authoritative but approachable",
+          "prompt_elevenlabs": "[Measured pace, gravitas]\n\"In the depths of the Pacific Ocean [pause] a world unknown to most of humanity thrives.\"\n\n[Slight wonder in voice]\n\"Here, where sunlight never reaches [short pause] life has found a way.\"\n\n[Building intensity]\n\"What scientists discovered would CHALLENGE everything we thought we knew.\"\n\n[Return to measured]\n\"This is the story of that discovery.\"",
+          "settings": "Stability: 0.65, Similarity: 0.75, Style: 0.3",
+          "notes": "Use for documentaries, explainer videos, brand films"
+        },
+        {
+          "id": "voice-narration-commercial",
+          "title": "Commercial Voiceover",
+          "platforms": ["elevenlabs"],
+          "voice_profile": "Female, 30s, warm and confident, slight smile in voice, professional but friendly",
+          "prompt_elevenlabs": "[Warm, conversational]\n\"We know you're busy. [short pause] Life moves fast.\"\n\n[Understanding tone]\n\"That's why we created something different.\"\n\n[Building excitement, slightly faster]\n\"A solution that works AS HARD as you do.\"\n\n[Confident, call to action]\n\"Experience the difference. [pause] You deserve it.\"\n\n[Warm close]\n\"Brand Name. [short pause] Designed for you.\"",
+          "settings": "Stability: 0.5, Similarity: 0.8, Style: 0.4",
+          "notes": "Use for TV/radio commercials, brand videos"
+        }
+      ],
+      "character": [
+        {
+          "id": "voice-char-game",
+          "title": "Game Character Voice",
+          "platforms": ["elevenlabs", "bark"],
+          "voice_profile": "Female, 20s, fantasy warrior, strong and determined, slight Nordic accent",
+          "prompt_elevenlabs": "[Battle-ready, intense]\n\"The enemy approaches! [short pause] HOLD THE LINE!\"\n\n[Fierce determination]\n\"We did not come this far to FAIL now.\"\n\n[Rallying, inspiring]\n\"For our homeland! [pause] For VICTORY!\"\n\n[After battle, exhausted but satisfied]\n\"[heavy breath] It is done. [pause] We live to fight another day.\"",
+          "notes": "Use for game development, animation"
+        }
+      ]
+    }
+  }
+}
